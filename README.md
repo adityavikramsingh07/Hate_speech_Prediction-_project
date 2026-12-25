@@ -6,6 +6,8 @@ Sorts English comments into three groups: hate speech, offensive but not hate, o
 
 > The dataset contains real offensive tweets, including slurs.
 
+![Web page checking a friendly comment](docs/app.png)
+
 ## Results
 
 Tested on 4,957 tweets the model never saw:
