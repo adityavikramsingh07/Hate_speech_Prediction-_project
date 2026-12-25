@@ -19,7 +19,7 @@ Tested on 4,957 tweets the model never saw:
 
 **Why macro F1?** Only 6% of the tweets are hate speech. A model that never finds any hate speech still gets 77% accuracy, so accuracy alone is misleading. Macro F1 counts each class equally.
 
-**Where it fails:** it finds 49% of real hate speech. Most of the rest is called "offensive". People often disagreed on these tweets too.
+**Where it fails:** it finds 49% of real hate speech. Most of the rest is called "offensive". The line is unclear for people too: they all agreed on only 18% of the hate speech tweets.
 
 ### Notebook: RNN, LSTM and BERT
 
@@ -72,4 +72,4 @@ tests/       checks the cleaning, the split and the quality
 
 ## Use it carefully
 
-Research on this dataset found that models can flag African American English as offensive more often than other text. Do not use this to remove comments or punish people without a human check.
+[Davidson, Bhattacharya and Weber (2019)](https://aclanthology.org/W19-3504/) found that models trained on this dataset, and on four similar ones, label tweets in African American English as abusive much more often. Do not use this to remove comments or punish people without a human check.
